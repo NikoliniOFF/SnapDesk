@@ -199,7 +199,7 @@ SnapDesk сам проверяет новые версии на этой стр�
   <tr>
     <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="docs/assets/apps/cleandesk.png" alt="CleanDesk" width="72"></a></td>
     <td>
-      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках» и очистка диска: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br>
+      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках», очистка диска и обслуживание Windows: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br>
       <sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub>
     </td>
   </tr>
